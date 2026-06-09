@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Confirmación de cambio de correo</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f1f1f1;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+
+        .email-wrapper {
+            max-width: 600px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .header {
+            background-color: #3b7fd8;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+            .header h1 {
+                margin: 0;
+                font-size: 24px;
+            }
+
+        .content {
+            padding: 30px 20px;
+        }
+
+            .content h2 {
+                font-size: 20px;
+                margin-bottom: 16px;
+                color: #3b7fd8;
+            }
+
+            .content p {
+                font-size: 16px;
+                line-height: 1.6;
+            }
+
+        .button-wrapper {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .button {
+            background-color: #38ca2a;
+            color: #ffffff !important;
+            padding: 14px 24px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 6px;
+            display: inline-block;
+        }
+
+        .footer {
+            font-size: 14px;
+            text-align: center;
+            padding: 20px;
+            color: #888888;
+        }
+
+        .highlight {
+            color: #3b7fd8;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .email-wrapper {
+                width: 100%;
+                border-radius: 0;
+            }
+
+            .content {
+                padding: 20px 15px;
+            }
+
+            .button {
+                width: 100%;
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-wrapper">
+        <div class="header">
+            <h1>Bara Oferta</h1>
+        </div>
+
+        <div class="content">
+            <h2>Confirmación de nuevo correo electrónico</h2>
+            <p>
+                Has solicitado actualizar tu dirección de correo electrónico asociada a tu cuenta <strong>"{{EMAIL}}"</strong> en <span class="highlight">Bara Oferta</span>.
+            </p>
+            <p>
+                Para confirmar este cambio, por favor haz clic en el botón de abajo:
+            </p>
+
+            <div class="button-wrapper">
+                <a href="{{LINK}}" class="button">Confirmar nuevo correo</a>
+            </div>
+
+            <p>
+                Si tú no solicitaste este cambio, puedes ignorar este mensaje. Tu dirección de correo actual seguirá siendo válida.
+            </p>
+        </div>
+
+        <div class="footer">
+            &copy; 2025 Bara Oferta. Todos los derechos reservados.
+        </div>
+    </div>
+</body>
+</html>

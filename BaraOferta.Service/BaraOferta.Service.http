@@ -1,0 +1,6 @@
+@BaraOferta.Service_HostAddress = http://localhost:5131
+
+GET {{BaraOferta.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
